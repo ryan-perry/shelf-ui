@@ -1,0 +1,39 @@
+{
+  "name": "@ryan-perry/shelf-ui",
+  "version": "0.1.0",
+  "description": "",
+  "private": true,
+  "main": "./dist/shelf-ui.cjs.js",
+  "module": "./dist/shelf-ui.es.js",
+  "exports": {
+    ".": {
+      "import": "./dist/shelf-ui.es.js",
+      "require": "./dist/shelf-ui.cjs.js"
+    }
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Ryan Perry <ryan@ryanperry.me> (https://ryanperry.me/)",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@ryan-perry/shelf-ui-tokens": "workspace:*",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@storybook/react-vite": "^10.5.7",
+    "@types/node": "^24.13.1",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "@vitejs/plugin-react": "^6.0.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.2.1"
+  },
+  "peerDependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  }
+}

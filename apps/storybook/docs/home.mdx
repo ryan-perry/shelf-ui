@@ -1,0 +1,21 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import pkg from "../package.json";
+import LinkTo from "@storybook/addon-links/react";
+
+<Meta title="Getting Started/About" />
+
+<div className="sg-home">
+
+# ShelfUI
+
+A component library to take of the shelf.
+
+<LinkTo kind="Components/Card" story="Docs">
+  View Components
+</LinkTo>
+
+<div className="sg-home__footer">
+  &copy; {new Date().getFullYear()} Ryan Perry v{pkg.version}
+</div>
+
+</div>
